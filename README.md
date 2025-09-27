@@ -1,11 +1,15 @@
-# GenAI Resume Optimizer 🤖
+# Rolematchr - A GenAI Resume Optimizer 🤖
 
-Demonstrates integration of **Streamlit UI** + **Gemini API** for analyzing resumes and providing career recommendations.  
-This project is for **portfolio/demo purposes** and is **not production-ready**.
+This project showcases a seamless integration of Streamlit and Google Gemini API to analyze resumes, compare them with target job descriptions, and provide actionable career insights. Users can receive ATS-friendliness scores, tailored role suggestions, estimated salary ranges, and practical resume improvement tips.
 
----
+⚠️ Note: This is a portfolio/demo project and not intended for production use.
 
-## 🚀 Features
+## 🎯 Demo
+**Try it live :** [RoleMatchr](https://rolematchr.streamlit.app)
+
+--- 
+
+## 🚀 How to use?
 - Upload your resume (PDF or DOCX) and paste a job description.  
 - AI analyzes your resume and provides:  
   - ATS (Applicant Tracking System) compatibility score  
@@ -27,8 +31,8 @@ This project is for **portfolio/demo purposes** and is **not production-ready**.
 ## 📂 Getting Started (Local)
 ### 1. Clone the repository:
 ```bash
-git clone https://github.com/Abhinav-Muralidhar/GenAI-Resume-Optimizer.git
-cd GenAI-Resume-Optimizer
+git clone https://github.com/Abhinav-Muralidhar/Rolematchr.git
+cd Rolematchr
 ```
 ### 2. Create a virtual environment and install dependencies:
 ```bash
